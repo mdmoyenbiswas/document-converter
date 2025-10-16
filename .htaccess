@@ -1,0 +1,19 @@
+# .htaccess for cPanel Passenger Python hosting
+
+# Enable Passenger
+PassengerEnabled On
+PassengerAppRoot /home/u578310802/public_html/converter
+
+# Set Python version (update path to match your Python version)
+PassengerPython /home/u578310802/virtualenv/converter/3.11/bin/python3
+
+# Handle errors
+PassengerStartupFile passenger_wsgi.py
+PassengerAppType wsgi
+
+# Increase timeout for large file uploads
+PassengerMaxRequestTime 300
+
+# NOTE: Username: u578310802
+# The Python version path (3.11) should match what you selected in cPanel
+

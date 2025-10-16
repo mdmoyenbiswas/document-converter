@@ -1,0 +1,58 @@
+# HOW TO FIND YOUR CPANEL USERNAME
+
+Based on your email: mmm.biswas@gmail.com
+Your cPanel username is MOST LIKELY one of these:
+
+1. sutrhs       (from domain sutrhs.in) ← MOST LIKELY
+2. biswas       (from your email)
+3. mmmbiswas    (from email prefix)
+4. mdbiswas     (from your name)
+
+=====================================
+TO FIND YOUR EXACT USERNAME:
+=====================================
+
+Step 1: Login to cPanel
+   URL: https://sutrhs.in:2083
+   OR:  https://sutrhs.in/cpanel
+
+Step 2: Look at TOP-RIGHT corner
+   You'll see: "Logged in as: YOUR_USERNAME"
+
+Step 3: Write it down!
+
+=====================================
+ALTERNATIVE METHODS:
+=====================================
+
+Method 1: File Manager
+   - Open File Manager in cPanel
+   - Look at path: /home/YOUR_USERNAME/
+   - The folder name is your username
+
+Method 2: Terminal
+   - Open Terminal in cPanel
+   - Type: whoami
+   - Press Enter
+   - The result is your username!
+
+Method 3: Check Welcome Email
+   - Search email for "hosting" or "welcome"
+   - Look for cPanel credentials
+
+=====================================
+ONCE YOU FIND IT:
+=====================================
+
+Update .htaccess file if it's NOT "sutrhs":
+
+Replace these lines:
+   /home/sutrhs/public_html/converter
+   /home/sutrhs/virtualenv/converter/3.11/bin/python3
+
+With:
+   /home/YOUR_ACTUAL_USERNAME/public_html/converter
+   /home/YOUR_ACTUAL_USERNAME/virtualenv/converter/3.11/bin/python3
+
+=====================================
+
